@@ -1,0 +1,44 @@
+id: landscape_geolocation
+version: 1.0.0
+goal: Định vị địa lý ảnh/video phong cảnh bằng manh mối thực địa, OSM và đối chiếu
+  3D tối thiểu 3 điểm mốc.
+inputs:
+- landscape_image_or_video
+outputs:
+- candidate_coordinates
+- matched_landmarks
+- confidence_level
+scope: PUBLIC_RESEARCH
+skills:
+- landscape-geolocation
+- evidence-preservation
+tool_ids:
+- geohints
+- bellingcat_osm_search
+- overpass_turbo
+- google_maps
+- google_earth_web
+- mapillary
+dependencies: []
+approval_gates:
+- human_visual_confirmation_of_3_landmarks
+fallback_ids:
+- kartaview
+- opentopomap
+retry_limit: 2
+token_budget:
+  max_context_tokens: 6000
+  preferred_model_tier: frontier_verify
+api_budget:
+  max_requests: 15
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Checkpoint candidate coordinates and visual matches
+stop_conditions:
+- '>=3 fixed landmarks verified'
+- human confirms coordinate match
+evidence_requirements:
+  min_independent_sources: 2
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: UNKNOWN

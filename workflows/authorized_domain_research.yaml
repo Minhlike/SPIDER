@@ -1,0 +1,45 @@
+id: authorized_domain_research
+version: 1.0.0
+goal: Điều tra thụ động hạ tầng tên miền/IP/ASN bằng SPIDER core deterministic và
+  đối chiếu BGP/RDAP.
+inputs:
+- domain_or_ip_or_asn
+outputs:
+- spider_case_digest
+- proof_graph
+- provenance_report
+scope: PUBLIC_INFRASTRUCTURE
+skills:
+- authorized-cyber-research
+- evidence-preservation
+tool_ids:
+- spider_native_dns
+- spider_native_rdap
+- spider_native_ct
+- spider_subfinder
+- spider_metabigor
+- ripestat
+- apnic_whois
+dependencies: []
+approval_gates:
+- human_approval_for_target_direct_or_paid_uncover
+fallback_ids:
+- crt_sh
+- bgp_tools
+retry_limit: 2
+token_budget:
+  max_context_tokens: 6000
+  preferred_model_tier: balanced
+api_budget:
+  max_requests: 20
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: SPIDER durable frontier & SQLite WAL checkpoint
+stop_conditions:
+- frontier exhausted or budget cap reached
+- graph rebuild verified
+evidence_requirements:
+  min_independent_sources: 2
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: UNKNOWN

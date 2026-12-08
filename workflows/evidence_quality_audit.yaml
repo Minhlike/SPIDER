@@ -1,0 +1,42 @@
+id: evidence_quality_audit
+version: 1.0.0
+goal: Kiểm toán chất lượng chuỗi vật chứng, phát hiện mirror cluster, khoảng trống
+  provenance và ảo giác AI.
+inputs:
+- case_id_or_evidence_matrix
+outputs:
+- audit_findings
+- conflict_list
+- remediation_actions
+scope: LOCAL_WORKSPACE
+skills:
+- evidence-preservation
+- ai-fact-checking
+- source-verification
+tool_ids:
+- spider_evidence_store
+- spider_mcp_stdio
+- berkeley_protocol
+- replayweb_page
+- cyberchef
+dependencies: []
+approval_gates:
+- human_signoff_on_conflicts
+fallback_ids:
+- singlefile_ext
+retry_limit: 1
+token_budget:
+  max_context_tokens: 8000
+  preferred_model_tier: frontier_verify
+api_budget:
+  max_requests: 0
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Read-only audit over immutable evidence store
+stop_conditions:
+- 100% claims checked for SHA-256 and independent lineage
+evidence_requirements:
+  min_independent_sources: 1
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: INSUFFICIENT_EVIDENCE

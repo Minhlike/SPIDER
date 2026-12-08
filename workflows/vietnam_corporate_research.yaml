@@ -1,0 +1,44 @@
+id: vietnam_corporate_research
+version: 1.0.0
+goal: Nghiên cứu thông tin pháp nhân, tình trạng MST, đấu thầu công và công bố chứng
+  khoán Việt Nam.
+inputs:
+- tax_code_or_company_name_or_ticker
+outputs:
+- legal_entity_profile
+- procurement_hits
+- financial_disclosures
+scope: PUBLIC_RESEARCH
+skills:
+- vietnam-public-data
+- corporate-research
+- evidence-preservation
+tool_ids:
+- vn_dang_ky_kinh_doanh
+- vn_thue_nnt
+- vn_mua_sam_cong
+- vn_hose
+- vn_hnx
+- vn_ssc
+dependencies: []
+approval_gates:
+- human_captcha_for_dkkd_and_tax_portal
+fallback_ids:
+- opencorporates
+- gleif_lei
+retry_limit: 2
+token_budget:
+  max_context_tokens: 6000
+  preferred_model_tier: balanced
+api_budget:
+  max_requests: 15
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Checkpoint verified tax code and legal name before expansion
+stop_conditions:
+- official registry + tax status corroborated
+evidence_requirements:
+  min_independent_sources: 2
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: UNKNOWN

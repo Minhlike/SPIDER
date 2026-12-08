@@ -1,0 +1,122 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-08",
+  "install_policy": "official_chrome_web_store_only_no_sideload_no_enterprise_force",
+  "recommended_site_access": "On Click or Specific Sites whenever supported by extension",
+  "extensions": [
+    {
+      "id": "ddkjiahejlhfcafbddmgiahcphecmpfh",
+      "name": "uBlock Origin Lite",
+      "publisher": "Raymond Hill (gorhill)",
+      "category": "OPSEC & Browser Hygiene",
+      "store_url": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
+      "source_repo": "https://github.com/gorhill/uBlock",
+      "recommended_permission": "Basic / Optimal filtering (MV3 declarativeNetRequest; no broad read-page JS)",
+      "pin_to_toolbar": true,
+      "purpose_vi": "Chặn tracker và malvertising nhẹ theo chuẩn Manifest V3, bảo vệ vệ sinh trình duyệt khi mở nguồn lạ.",
+      "privacy_note_vi": "Xử lý 100% cục bộ, không thu thập dữ liệu duyệt web.",
+      "install_status": "INSTALLED_VERIFIED (v2026.1204.2038 MV3)"
+    },
+    {
+      "id": "mpiodijhokgodhhofbcjdecpffjipkle",
+      "name": "SingleFile",
+      "publisher": "Gildas Lormeau",
+      "category": "Evidence Preservation",
+      "store_url": "https://chromewebstore.google.com/detail/singlefile/mpiodijhokgodhhofbcjdecpffjipkle",
+      "source_repo": "https://github.com/gildas-lormeau/SingleFile",
+      "recommended_permission": "On Click (chỉ chạy khi người dùng bấm lưu bằng chứng)",
+      "pin_to_toolbar": true,
+      "purpose_vi": "Lưu nguyên vẹn trang web đang mở thành 1 file HTML tự chứa để bảo quản chứng cứ offline.",
+      "privacy_note_vi": "Lưu trực tiếp xuống máy local; không gửi dữ liệu lên server ngoài.",
+      "install_status": "INSTALLED_VERIFIED (v1.44.0 MV3)"
+    },
+    {
+      "id": "cnojnbdhbhnkbcieeekonklommdnndci",
+      "name": "Search by Image",
+      "publisher": "Armin Sebastian (dessant)",
+      "category": "Image Forensics",
+      "store_url": "https://chromewebstore.google.com/detail/search-by-image/cnojnbdhbhnkbcieeekonklommdnndci",
+      "source_repo": "https://github.com/dessant/search-by-image",
+      "recommended_permission": "On Click / Context menu",
+      "pin_to_toolbar": true,
+      "purpose_vi": "Chuột phải tìm kiếm ngược ảnh trên Google, Bing, Yandex, TinEye nhanh chóng.",
+      "privacy_note_vi": "Chỉ gửi ảnh được chọn tới công cụ tìm kiếm ngược bạn kích hoạt.",
+      "install_status": "INSTALLED_VERIFIED (v8.5.4 MV3)"
+    },
+    {
+      "id": "mhccpoafgdgbhnjfhkcmgknndkeenfhe",
+      "name": "Fake news debunker by InVID & WeVerify",
+      "publisher": "InVID / WeVerify / VeraAI",
+      "category": "Video & Image Verification",
+      "store_url": "https://chromewebstore.google.com/detail/fake-news-debunker-by-inv/mhccpoafgdgbhnjfhkcmgknndkeenfhe",
+      "source_repo": "https://www.invid-project.eu/",
+      "recommended_permission": "On Click (mở hộp công cụ khi cần phân tích video/ảnh)",
+      "pin_to_toolbar": true,
+      "purpose_vi": "Tách keyframe video, kiểm tra metadata, kính lúp pháp chứng và tìm kiếm ngược.",
+      "privacy_note_vi": "Chỉ gửi URL/frame khi người dùng kích hoạt công cụ kiểm chứng tương ứng.",
+      "install_status": "INSTALLED_VERIFIED (v0.94 MV3)"
+    },
+    {
+      "id": "fpnmgdkabkmnadcjpehmlllkndpkmiak",
+      "name": "Wayback Machine",
+      "publisher": "Internet Archive",
+      "category": "Web Archives",
+      "store_url": "https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak",
+      "source_repo": "https://archive.org/",
+      "recommended_permission": "On Click (TẮT tự động kiểm tra mọi URL ở nền để giữ OPSEC)",
+      "pin_to_toolbar": true,
+      "purpose_vi": "Kiểm tra bản lưu trang 404/đã sửa và chụp bản lưu công khai trên Wayback Machine.",
+      "privacy_note_vi": "Lưu ý tắt auto-check nền để không gửi mọi URL đang duyệt về archive.org.",
+      "install_status": "INSTALLED_VERIFIED (v3.4.8 MV3)"
+    },
+    {
+      "id": "fpeoodllldobpkbkabpblcfaogecpndd",
+      "name": "ArchiveWeb.page",
+      "publisher": "Webrecorder",
+      "category": "Web Archives & Evidence",
+      "store_url": "https://chromewebstore.google.com/detail/webrecorder-archivewebpag/fpeoodllldobpkbkabpblcfaogecpndd",
+      "source_repo": "https://github.com/webrecorder/archiveweb.page",
+      "recommended_permission": "On Click (chỉ ghi lại tab khi người dùng bật chế độ Record)",
+      "pin_to_toolbar": true,
+      "purpose_vi": "Ghi lại trang web tương tác cao thành gói lưu trữ WACZ chuẩn pháp chứng và phát lại bằng ReplayWeb.page.",
+      "privacy_note_vi": "Lưu cục bộ trong trình duyệt; tự xuất file .wacz vào D:\\SPIDER_LOCAL\\evidence.",
+      "install_status": "PENDING_USER_CLICK_FROM_STORE"
+    },
+    {
+      "id": "iplffkdpngmdjhlpjmppncnlhomiipha",
+      "name": "Unpaywall",
+      "publisher": "OurResearch",
+      "category": "Academic Search",
+      "store_url": "https://chromewebstore.google.com/detail/unpaywall/iplffkdpngmdjhlpjmppncnlhomiipha",
+      "source_repo": "https://unpaywall.org/",
+      "recommended_permission": "On Click hoặc chỉ trên các trang tạp chí khoa học",
+      "pin_to_toolbar": false,
+      "purpose_vi": "Tìm bản PDF truy cập mở hợp pháp cho bài báo khoa học có DOI.",
+      "privacy_note_vi": "Chỉ truy vấn DOI bài báo khoa học hợp pháp, không vượt paywall trái phép.",
+      "install_status": "INSTALLED_VERIFIED (v3.99 MV3)"
+    },
+    {
+      "id": "gppongmhjkpfnbhagpmjfkannfbllamg",
+      "name": "Wappalyzer - Technology profiler",
+      "publisher": "Wappalyzer",
+      "category": "Passive Cyber OSINT",
+      "store_url": "https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg",
+      "source_repo": "https://www.wappalyzer.com/",
+      "recommended_permission": "On Click (tắt telemetry trong cài đặt extension sau khi cài)",
+      "pin_to_toolbar": true,
+      "purpose_vi": "Nhận diện thụ động CMS, framework, CDN, máy chủ web của trang đang mở.",
+      "privacy_note_vi": "Khuyến nghị đặt Site Access = On Click và tắt chia sẻ dữ liệu thống kê.",
+      "install_status": "INSTALLED_VERIFIED (v6.12.9 MV3)"
+    }
+  ],
+  "deferred_extensions": [
+    {
+      "name": "Zotero Connector",
+      "reason": "Để sau cùng với phần mềm Zotero Desktop ở giai đoạn Software Later."
+    },
+    {
+      "name": "Web Archives / Instant Data Scraper",
+      "reason": "Không cài dư thừa để giữ bộ tối thiểu 8 extension nhẹ RAM và ít quyền."
+    }
+  ]
+}

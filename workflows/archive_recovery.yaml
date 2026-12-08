@@ -1,0 +1,42 @@
+id: archive_recovery
+version: 1.0.0
+goal: Khôi phục nội dung website đã biến mất hoặc so sánh chỉnh sửa qua Wayback, Arquivo.pt,
+  Common Crawl.
+inputs:
+- target_url_or_domain
+outputs:
+- archived_snapshots
+- diff_summary
+- local_wacz_or_html
+scope: PUBLIC_RESEARCH
+skills:
+- web-archives
+- evidence-preservation
+tool_ids:
+- wayback_machine
+- wayback_cdx_api
+- arquivo_pt
+- archive_today
+- common_crawl
+- singlefile_ext
+dependencies: []
+approval_gates:
+- human_captcha_if_archive_today
+fallback_ids:
+- replayweb_page
+retry_limit: 2
+token_budget:
+  max_context_tokens: 5000
+  preferred_model_tier: fast
+api_budget:
+  max_requests: 15
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Store raw CDX index and snapshot hashes
+stop_conditions:
+- snapshot recovered or NO_ARCHIVED_OBSERVATION recorded
+evidence_requirements:
+  min_independent_sources: 1
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: UNKNOWN

@@ -1,0 +1,47 @@
+id: public_claim_verification
+version: 1.0.0
+goal: Kiểm chứng một tuyên bố công khai bằng Lateral Reading, tam giác hóa đa nguồn
+  và kiểm toán trích dẫn.
+inputs:
+- claim_text
+- optional_source_url
+outputs:
+- verification_status
+- evidence_matrix
+- confidence_level
+scope: PUBLIC_RESEARCH
+skills:
+- source-verification
+- advanced-search
+- ai-fact-checking
+tool_ids:
+- afp_factcheck
+- snopes
+- google_fact_check_explorer
+- google_advanced_search
+- wayback_machine
+dependencies:
+- wayback_machine
+approval_gates:
+- external_upload_if_file
+fallback_ids:
+- arquivo_pt
+- bing_search
+retry_limit: 2
+token_budget:
+  max_context_tokens: 6000
+  preferred_model_tier: balanced
+api_budget:
+  max_requests: 15
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Save state after source triangulation step
+stop_conditions:
+- '>=2 independent sources verified'
+- all claims backed or marked UNKNOWN
+- retry limit reached
+evidence_requirements:
+  min_independent_sources: 2
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: UNKNOWN

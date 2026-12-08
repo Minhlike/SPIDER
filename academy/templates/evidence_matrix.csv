@@ -1,0 +1,2 @@
+evidence_id,claim_id,source_url,observed_at_utc,published_at,acquisition_method,mime_type,sha256,tool_name_version,admiralty_rating,independent_family,review_status,notes
+EV-001,CL-001,https://example.org/public-doc,2026-12-08T08:00:00Z,2026-12-01,BROWSER_SINGLEFILE,text/html,<64_HEX_SHA256>,SingleFile/1.22,A1,official_registry,VERIFIED,Mẫu ghi nhận bằng chứng chuẩn Berkeley Protocol

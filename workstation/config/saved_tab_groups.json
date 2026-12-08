@@ -1,0 +1,608 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-08",
+  "startup_tabs": [
+    {
+      "id": "spider_workstation_dashboard",
+      "title": "SPIDER OSINT Workstation Dashboard",
+      "url": "file:///D:/PhanMem_Tools/SPIDER/workstation/dashboard/index.html"
+    }
+  ],
+  "groups": [
+    {
+      "id": "START",
+      "title": "START — Khởi động & Quy chuẩn",
+      "color": "blue",
+      "tabs": [
+        {
+          "id": "spider_workstation_dashboard",
+          "title": "SPIDER OSINT Workstation Dashboard",
+          "url": "file:///D:/PhanMem_Tools/SPIDER/workstation/dashboard/index.html",
+          "category": "EVIDENCE_REPORTING"
+        },
+        {
+          "id": "spider_local_web_ui",
+          "title": "SPIDER Engine Local Web UI",
+          "url": "http://127.0.0.1:8876/",
+          "category": "PASSIVE_CYBER_OSINT"
+        },
+        {
+          "id": "week_in_osint",
+          "title": "Week in OSINT (Sector035)",
+          "url": "https://sector035.nl/",
+          "category": "UPDATES"
+        },
+        {
+          "id": "agent_skills_spec",
+          "title": "Agent Skills Standard (agentskills.io)",
+          "url": "https://agentskills.io/",
+          "category": "ACADEMY"
+        },
+        {
+          "id": "mcp_spec",
+          "title": "Model Context Protocol (MCP) Official Docs",
+          "url": "https://modelcontextprotocol.io/",
+          "category": "ACADEMY"
+        }
+      ]
+    },
+    {
+      "id": "ACADEMY",
+      "title": "ACADEMY — Giáo trình & Tư duy",
+      "color": "cyan",
+      "tabs": [
+        {
+          "id": "bellingcat_resources",
+          "title": "Bellingcat Resources & Guides",
+          "url": "https://www.bellingcat.com/resources/",
+          "category": "ACADEMY"
+        },
+        {
+          "id": "bellingcat_toolkit",
+          "title": "Bellingcat Online Investigation Toolkit",
+          "url": "https://bellingcat.gitbook.io/toolkit",
+          "category": "ACADEMY"
+        },
+        {
+          "id": "gijn_resource_center",
+          "title": "GIJN Resource Center",
+          "url": "https://gijn.org/resource-center/",
+          "category": "ACADEMY"
+        },
+        {
+          "id": "digital_digging",
+          "title": "Henk van Ess — Digital Digging",
+          "url": "https://www.digitaldigging.org/",
+          "category": "ACADEMY"
+        },
+        {
+          "id": "exposing_invisible_kit",
+          "title": "Exposing the Invisible: The Kit",
+          "url": "https://kit.exposingtheinvisible.org/",
+          "category": "ACADEMY"
+        },
+        {
+          "id": "verification_handbook",
+          "title": "Verification Handbook (EJC)",
+          "url": "https://verificationhandbook.com/",
+          "category": "ACADEMY"
+        }
+      ]
+    },
+    {
+      "id": "AI",
+      "title": "AI — Nghiên cứu cùng AI có kiểm chứng",
+      "color": "purple",
+      "tabs": [
+        {
+          "id": "chatgpt_web",
+          "title": "ChatGPT (OpenAI)",
+          "url": "https://chatgpt.com/",
+          "category": "AI_RESEARCH"
+        },
+        {
+          "id": "gemini_web",
+          "title": "Google Gemini",
+          "url": "https://gemini.google.com/",
+          "category": "AI_RESEARCH"
+        },
+        {
+          "id": "notebooklm",
+          "title": "Google NotebookLM",
+          "url": "https://notebooklm.google.com/",
+          "category": "AI_RESEARCH"
+        },
+        {
+          "id": "claude_web",
+          "title": "Claude (Anthropic)",
+          "url": "https://claude.ai/",
+          "category": "AI_RESEARCH"
+        },
+        {
+          "id": "perplexity_ai",
+          "title": "Perplexity AI",
+          "url": "https://www.perplexity.ai/",
+          "category": "AI_RESEARCH"
+        },
+        {
+          "id": "deepl_translate",
+          "title": "DeepL Translator",
+          "url": "https://www.deepl.com/translator",
+          "category": "AI_RESEARCH"
+        }
+      ]
+    },
+    {
+      "id": "SEARCH",
+      "title": "SEARCH — Tìm kiếm nâng cao & Học thuật",
+      "color": "green",
+      "tabs": [
+        {
+          "id": "google_advanced_search",
+          "title": "Google Advanced Search",
+          "url": "https://www.google.com/advanced_search",
+          "category": "ADVANCED_SEARCH"
+        },
+        {
+          "id": "bing_search",
+          "title": "Microsoft Bing Search",
+          "url": "https://www.bing.com/",
+          "category": "ADVANCED_SEARCH"
+        },
+        {
+          "id": "duckduckgo_search",
+          "title": "DuckDuckGo",
+          "url": "https://duckduckgo.com/",
+          "category": "ADVANCED_SEARCH"
+        },
+        {
+          "id": "google_scholar",
+          "title": "Google Scholar",
+          "url": "https://scholar.google.com/",
+          "category": "ADVANCED_SEARCH"
+        },
+        {
+          "id": "openalex",
+          "title": "OpenAlex",
+          "url": "https://openalex.org/",
+          "category": "ADVANCED_SEARCH"
+        },
+        {
+          "id": "crossref_search",
+          "title": "Crossref Metadata Search",
+          "url": "https://search.crossref.org/",
+          "category": "ADVANCED_SEARCH"
+        }
+      ]
+    },
+    {
+      "id": "VIETNAM",
+      "title": "VIETNAM — Dữ liệu công khai Việt Nam",
+      "color": "red",
+      "tabs": [
+        {
+          "id": "vn_dang_ky_kinh_doanh",
+          "title": "Cổng thông tin quốc gia về đăng ký doanh nghiệp",
+          "url": "https://dangkykinhdoanh.gov.vn/",
+          "category": "VIETNAM_OSINT"
+        },
+        {
+          "id": "vn_mua_sam_cong",
+          "title": "Hệ thống mạng đấu thầu quốc gia (Bộ Tài chính)",
+          "url": "https://muasamcong.mof.gov.vn/",
+          "category": "VIETNAM_OSINT"
+        },
+        {
+          "id": "vn_cuc_thong_ke",
+          "title": "Cục Thống kê Việt Nam (NSO)",
+          "url": "https://www.nso.gov.vn/",
+          "category": "VIETNAM_OSINT"
+        },
+        {
+          "id": "vn_vbpl",
+          "title": "CSDL Quốc gia về Văn bản Pháp luật",
+          "url": "https://vbpl.vn/",
+          "category": "VIETNAM_OSINT"
+        },
+        {
+          "id": "vn_cong_bao",
+          "title": "Công báo Chính phủ nước CHXHCN Việt Nam",
+          "url": "https://congbao.chinhphu.vn/",
+          "category": "VIETNAM_OSINT"
+        },
+        {
+          "id": "vn_vnnic",
+          "title": "Trung tâm Internet Việt Nam (VNNIC)",
+          "url": "https://vnnic.vn/",
+          "category": "VIETNAM_OSINT"
+        },
+        {
+          "id": "vn_hose",
+          "title": "Sở Giao dịch Chứng khoán TP.HCM (HOSE)",
+          "url": "https://www.hsx.vn/",
+          "category": "VIETNAM_OSINT"
+        },
+        {
+          "id": "vn_chinh_phu",
+          "title": "Cổng Thông tin Điện tử Chính phủ",
+          "url": "https://chinhphu.vn/",
+          "category": "VIETNAM_OSINT"
+        }
+      ]
+    },
+    {
+      "id": "IMAGE/VIDEO",
+      "title": "IMAGE/VIDEO — Pháp chứng ảnh & video",
+      "color": "yellow",
+      "tabs": [
+        {
+          "id": "google_lens",
+          "title": "Google Lens (Reverse Image)",
+          "url": "https://lens.google.com/",
+          "category": "IMAGE_FORENSICS"
+        },
+        {
+          "id": "tineye",
+          "title": "TinEye Reverse Image Search",
+          "url": "https://tineye.com/",
+          "category": "IMAGE_FORENSICS"
+        },
+        {
+          "id": "yandex_images",
+          "title": "Yandex Images (Visual Search)",
+          "url": "https://yandex.com/images/",
+          "category": "IMAGE_FORENSICS"
+        },
+        {
+          "id": "forensically",
+          "title": "Forensically (29a.ch)",
+          "url": "https://29a.ch/photo-forensics/",
+          "category": "IMAGE_FORENSICS"
+        },
+        {
+          "id": "c2pa_verify",
+          "title": "Content Credentials Verify (C2PA)",
+          "url": "https://verify.contentauthenticity.org/",
+          "category": "IMAGE_FORENSICS"
+        },
+        {
+          "id": "invid_weverify",
+          "title": "InVID-WeVerify-VeraAI Verification Plugin",
+          "url": "https://www.invid-project.eu/tools-and-services/invid-verification-plugin/",
+          "category": "VIDEO_AUDIO"
+        },
+        {
+          "id": "google_fact_check_explorer",
+          "title": "Google Fact Check Explorer",
+          "url": "https://toolbox.google.com/factcheck/explorer",
+          "category": "VIDEO_AUDIO"
+        }
+      ]
+    },
+    {
+      "id": "GEOINT",
+      "title": "GEOINT — Định vị địa lý & Vận tải",
+      "color": "orange",
+      "tabs": [
+        {
+          "id": "google_maps",
+          "title": "Google Maps & Street View",
+          "url": "https://www.google.com/maps",
+          "category": "GEOINT"
+        },
+        {
+          "id": "google_earth_web",
+          "title": "Google Earth Web",
+          "url": "https://earth.google.com/web/",
+          "category": "GEOINT"
+        },
+        {
+          "id": "openstreetmap",
+          "title": "OpenStreetMap (OSM)",
+          "url": "https://www.openstreetmap.org/",
+          "category": "GEOINT"
+        },
+        {
+          "id": "overpass_turbo",
+          "title": "Overpass Turbo",
+          "url": "https://overpass-turbo.eu/",
+          "category": "GEOINT"
+        },
+        {
+          "id": "bellingcat_osm_search",
+          "title": "Bellingcat OSM Search",
+          "url": "https://osm-search.bellingcat.com/",
+          "category": "GEOINT"
+        },
+        {
+          "id": "mapillary",
+          "title": "Mapillary",
+          "url": "https://www.mapillary.com/app/",
+          "category": "GEOINT"
+        },
+        {
+          "id": "flightradar24",
+          "title": "FlightRadar24",
+          "url": "https://www.flightradar24.com/",
+          "category": "TRANSPORT"
+        }
+      ]
+    },
+    {
+      "id": "SATELLITE/TIME",
+      "title": "SATELLITE/TIME — Vệ tinh & Thời gian",
+      "color": "pink",
+      "tabs": [
+        {
+          "id": "copernicus_browser",
+          "title": "Copernicus Browser (ESA Sentinel)",
+          "url": "https://browser.dataspace.copernicus.eu/",
+          "category": "SATELLITE_TIME"
+        },
+        {
+          "id": "nasa_worldview",
+          "title": "NASA Worldview",
+          "url": "https://worldview.earthdata.nasa.gov/",
+          "category": "SATELLITE_TIME"
+        },
+        {
+          "id": "nasa_firms",
+          "title": "NASA FIRMS (Fire Information)",
+          "url": "https://firms.modaps.eosdis.nasa.gov/map/",
+          "category": "SATELLITE_TIME"
+        },
+        {
+          "id": "suncalc",
+          "title": "SunCalc",
+          "url": "https://www.suncalc.org/",
+          "category": "SATELLITE_TIME"
+        },
+        {
+          "id": "shademap",
+          "title": "ShadeMap",
+          "url": "https://shademap.app/",
+          "category": "SATELLITE_TIME"
+        },
+        {
+          "id": "timeanddate",
+          "title": "Timeanddate (Astronomy & Weather Archive)",
+          "url": "https://www.timeanddate.com/",
+          "category": "SATELLITE_TIME"
+        }
+      ]
+    },
+    {
+      "id": "ARCHIVES",
+      "title": "ARCHIVES — Kho lưu trữ Web",
+      "color": "grey",
+      "tabs": [
+        {
+          "id": "wayback_machine",
+          "title": "Wayback Machine (Internet Archive)",
+          "url": "https://web.archive.org/",
+          "category": "WEB_ARCHIVES"
+        },
+        {
+          "id": "arquivo_pt",
+          "title": "Arquivo.pt",
+          "url": "https://arquivo.pt/",
+          "category": "WEB_ARCHIVES"
+        },
+        {
+          "id": "archive_today",
+          "title": "Archive.today",
+          "url": "https://archive.today/",
+          "category": "WEB_ARCHIVES"
+        },
+        {
+          "id": "archiveweb_page",
+          "title": "ArchiveWeb.page (Webrecorder)",
+          "url": "https://archiveweb.page/",
+          "category": "WEB_ARCHIVES"
+        },
+        {
+          "id": "replayweb_page",
+          "title": "ReplayWeb.page (Webrecorder)",
+          "url": "https://replayweb.page/",
+          "category": "WEB_ARCHIVES"
+        },
+        {
+          "id": "common_crawl",
+          "title": "Common Crawl Index",
+          "url": "https://index.commoncrawl.org/",
+          "category": "WEB_ARCHIVES"
+        }
+      ]
+    },
+    {
+      "id": "CYBER",
+      "title": "CYBER — Hạ tầng mạng thụ động",
+      "color": "blue",
+      "tabs": [
+        {
+          "id": "icann_lookup",
+          "title": "ICANN Registration Data Lookup",
+          "url": "https://lookup.icann.org/",
+          "category": "PASSIVE_CYBER_OSINT"
+        },
+        {
+          "id": "rdap_org",
+          "title": "RDAP.org Bootstrap",
+          "url": "https://rdap.org/",
+          "category": "PASSIVE_CYBER_OSINT"
+        },
+        {
+          "id": "google_dig",
+          "title": "Google Admin Toolbox Dig",
+          "url": "https://toolbox.googleapps.com/apps/dig/",
+          "category": "PASSIVE_CYBER_OSINT"
+        },
+        {
+          "id": "crt_sh",
+          "title": "crt.sh (Sectigo Certificate Transparency)",
+          "url": "https://crt.sh/",
+          "category": "PASSIVE_CYBER_OSINT"
+        },
+        {
+          "id": "ripestat",
+          "title": "RIPEstat",
+          "url": "https://stat.ripe.net/",
+          "category": "PASSIVE_CYBER_OSINT"
+        },
+        {
+          "id": "apnic_whois",
+          "title": "APNIC Whois Search",
+          "url": "https://wq.apnic.net/static/search.html",
+          "category": "PASSIVE_CYBER_OSINT"
+        },
+        {
+          "id": "bgp_tools",
+          "title": "BGP.Tools",
+          "url": "https://bgp.tools/",
+          "category": "PASSIVE_CYBER_OSINT"
+        },
+        {
+          "id": "urlscan_io",
+          "title": "URLScan.io",
+          "url": "https://urlscan.io/",
+          "category": "PASSIVE_CYBER_OSINT"
+        }
+      ]
+    },
+    {
+      "id": "DATA",
+      "title": "DATA — Phân tích & Doanh nghiệp",
+      "color": "cyan",
+      "tabs": [
+        {
+          "id": "opencorporates",
+          "title": "OpenCorporates",
+          "url": "https://opencorporates.com/",
+          "category": "CORPORATE_ECONOMIC"
+        },
+        {
+          "id": "sec_edgar",
+          "title": "SEC EDGAR",
+          "url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+          "category": "CORPORATE_ECONOMIC"
+        },
+        {
+          "id": "world_bank_data",
+          "title": "World Bank Open Data",
+          "url": "https://data.worldbank.org/",
+          "category": "CORPORATE_ECONOMIC"
+        },
+        {
+          "id": "datawrapper",
+          "title": "Datawrapper",
+          "url": "https://www.datawrapper.de/",
+          "category": "DATA_ANALYSIS"
+        },
+        {
+          "id": "rawgraphs",
+          "title": "RAWGraphs",
+          "url": "https://app.rawgraphs.io/",
+          "category": "DATA_ANALYSIS"
+        },
+        {
+          "id": "regex101",
+          "title": "Regex101",
+          "url": "https://regex101.com/",
+          "category": "DATA_ANALYSIS"
+        },
+        {
+          "id": "cyberchef",
+          "title": "CyberChef (GCHQ)",
+          "url": "https://gchq.github.io/CyberChef/",
+          "category": "PASSIVE_CYBER_OSINT"
+        }
+      ]
+    },
+    {
+      "id": "EVIDENCE",
+      "title": "EVIDENCE — Chứng cứ & Báo cáo",
+      "color": "green",
+      "tabs": [
+        {
+          "id": "spider_evidence_store",
+          "title": "SPIDER Immutable Evidence & Case Templates",
+          "url": "http://127.0.0.1:8876",
+          "category": "EVIDENCE_REPORTING"
+        },
+        {
+          "id": "berkeley_protocol",
+          "title": "Berkeley Protocol (OHCHR / UC Berkeley)",
+          "url": "https://digitallibrary.un.org/record/3973652",
+          "category": "ACADEMY"
+        },
+        {
+          "id": "singlefile_ext",
+          "title": "SingleFile (Save Page as Single HTML)",
+          "url": "https://github.com/gildas-lormeau/SingleFile",
+          "category": "EVIDENCE_REPORTING"
+        },
+        {
+          "id": "archiveweb_page",
+          "title": "ArchiveWeb.page (Webrecorder)",
+          "url": "https://archiveweb.page/",
+          "category": "WEB_ARCHIVES"
+        },
+        {
+          "id": "replayweb_page",
+          "title": "ReplayWeb.page (Webrecorder)",
+          "url": "https://replayweb.page/",
+          "category": "WEB_ARCHIVES"
+        },
+        {
+          "id": "zotero_org",
+          "title": "Zotero (Citation & Source Management)",
+          "url": "https://www.zotero.org/",
+          "category": "EVIDENCE_REPORTING"
+        }
+      ]
+    },
+    {
+      "id": "PRACTICE",
+      "title": "PRACTICE — Thực hành OSINT",
+      "color": "purple",
+      "tabs": [
+        {
+          "id": "bellingcat_challenge",
+          "title": "Bellingcat Challenges",
+          "url": "https://challenge.bellingcat.com/",
+          "category": "ACADEMY"
+        },
+        {
+          "id": "sofia_santos_osint",
+          "title": "Sofia Santos — OSINT Exercises",
+          "url": "https://gralhix.com/list-of-osint-exercises/",
+          "category": "PRACTICE"
+        },
+        {
+          "id": "osint_dojo",
+          "title": "OSINT Dojo",
+          "url": "https://www.osintdojo.com/",
+          "category": "PRACTICE"
+        },
+        {
+          "id": "geohints",
+          "title": "GeoHints",
+          "url": "https://geohints.com/",
+          "category": "GEOINT"
+        },
+        {
+          "id": "openguessr",
+          "title": "OpenGuessr (Free Geolocation Drill)",
+          "url": "https://openguessr.com/",
+          "category": "PRACTICE"
+        },
+        {
+          "id": "cyberdefenders",
+          "title": "CyberDefenders (Blue Team & Threat Labs)",
+          "url": "https://cyberdefenders.org/",
+          "category": "PRACTICE"
+        }
+      ]
+    }
+  ]
+}

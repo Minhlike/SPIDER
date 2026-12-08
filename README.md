@@ -49,7 +49,7 @@ Simply double-click or run:
 run_spider.bat
 ```
 This automatically starts the backend on 127.0.0.1:8876 and opens your default browser.
-The launcher waits for database readiness, reuses the verified backend PID, and refuses to touch an unrelated port occupant. `start_spider.bat` remains a compatibility alias.
+The launcher waits for database readiness, reuses the verified backend PID, and refuses to touch an unrelated port occupant.
 To stop the server cleanly:
 ```cmd
 stop_spider.bat

@@ -1,0 +1,41 @@
+id: vietnam_legal_research
+version: 1.0.0
+goal: Tra cứu văn bản quy phạm pháp luật, hiệu lực thi hành và văn bản hợp nhất từ
+  cổng chính thức Việt Nam.
+inputs:
+- law_number_or_legal_topic
+outputs:
+- verified_legal_citations
+- validity_status
+- official_pdf_hashes
+scope: PUBLIC_RESEARCH
+skills:
+- vietnam-public-data
+- document-analysis
+- ai-fact-checking
+tool_ids:
+- vn_vbpl
+- vn_cong_bao
+- vn_quoc_hoi
+- vn_bo_tu_phap
+dependencies: []
+approval_gates:
+- human_legal_interpretation_check
+fallback_ids:
+- vn_chinh_phu
+retry_limit: 2
+token_budget:
+  max_context_tokens: 7000
+  preferred_model_tier: balanced
+api_budget:
+  max_requests: 10
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Verify article numbers against vbpl.vn before reporting
+stop_conditions:
+- all cited articles verified directly on vbpl.vn/congbao
+evidence_requirements:
+  min_independent_sources: 1
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: INSUFFICIENT_EVIDENCE

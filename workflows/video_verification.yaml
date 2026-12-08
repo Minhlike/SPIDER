@@ -1,0 +1,43 @@
+id: video_verification
+version: 1.0.0
+goal: Tách keyframe video công khai, tìm ngược khung hình và kiểm chứng bối cảnh sự
+  kiện.
+inputs:
+- public_video_url_or_file
+outputs:
+- keyframes_hashes
+- origin_leads
+- verification_status
+scope: PUBLIC_RESEARCH
+skills:
+- image-video-verification
+- source-verification
+- evidence-preservation
+tool_ids:
+- invid_weverify
+- google_fact_check_explorer
+- yandex_images
+- google_lens
+- archiveweb_page
+dependencies:
+- image_verification
+approval_gates:
+- human_approval_before_external_upload
+fallback_ids:
+- tineye
+retry_limit: 2
+token_budget:
+  max_context_tokens: 6000
+  preferred_model_tier: balanced
+api_budget:
+  max_requests: 12
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Persist keyframes locally before lookup
+stop_conditions:
+- origin clip verified or marked UNKNOWN
+evidence_requirements:
+  min_independent_sources: 2
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: UNKNOWN

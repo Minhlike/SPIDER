@@ -1,0 +1,44 @@
+id: public_document_research
+version: 1.0.0
+goal: Thu thập, xác thực nguồn gốc và phân tích có trích dẫn tài liệu công khai (PDF/văn
+  bản/bài báo).
+inputs:
+- document_url_or_doi_or_title
+outputs:
+- verified_metadata
+- extracted_claims
+- sha256_record
+scope: PUBLIC_RESEARCH
+skills:
+- document-analysis
+- source-verification
+- evidence-preservation
+tool_ids:
+- crossref_search
+- openalex
+- vn_vbpl
+- notebooklm
+- singlefile_ext
+dependencies: []
+approval_gates:
+- external_upload_to_notebooklm
+fallback_ids:
+- core_ac_uk
+- vn_cong_bao
+retry_limit: 2
+token_budget:
+  max_context_tokens: 8000
+  preferred_model_tier: balanced
+api_budget:
+  max_requests: 10
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Checkpoint raw document SHA-256 before AI synthesis
+stop_conditions:
+- source verified on official portal
+- hallucination audit 100% pass
+evidence_requirements:
+  min_independent_sources: 1
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: INSUFFICIENT_EVIDENCE

@@ -1,0 +1,35 @@
+{
+  "mcpServers": {
+    "spider-osint": {
+      "command": "D:\\PhanMem_Tools\\SPIDER\\runtime\\venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "spider.mcp.stdio",
+        "--root",
+        "D:\\PhanMem_Tools\\SPIDER"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "notes": "Read/write deterministic SPIDER evidence engine over stdio (schema v2). No HTTP listener."
+    },
+    "playwright-agent-isolated": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--user-data-dir=D:\\SPIDER_LOCAL\\browser\\agent",
+        "--headless"
+      ],
+      "enabled_by_default": false,
+      "notes": "FUTURE PHASE: Uses isolated D:\\SPIDER_LOCAL\\browser\\agent profile ONLY. Never point to D:\\SPIDER_LOCAL\\browser\\human or personal Chrome."
+    },
+    "chrome-devtools-ondemand": {
+      "command": "npx",
+      "args": [
+        "chrome-devtools-mcp@latest"
+      ],
+      "enabled_by_default": false,
+      "notes": "FUTURE PHASE: On-demand debugging/telemetry only. Never enable permanent remote debugging on human shortcut."
+    }
+  }
+}

@@ -16,6 +16,10 @@ tools/*.exe
 tools/*.zip
 tools/*.tar.gz
 tools/*_extracted/
+tools/**/*.exe
+tools/**/*.zip
+tools/**/*.tar.gz
+tools/**/*_extracted/
 
 # Runtime Data & Databases
 data/spider.db
@@ -74,7 +78,22 @@ config/local_override.yaml
 tools/spiderfoot/
 data/*.db*
 data/*.pid
-reports/
+reports/*
+!reports/STATUS.json
+!reports/CHECKPOINT.md
+!reports/FINAL_REPORT.md
+
+# Local workstation, browser profiles & sensitive artifacts
+SPIDER_LOCAL/
+browser/
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.cookie*
+*.pem
+*.key
 
 # All local settings, encrypted keys, launcher state and E2E output
 data/settings.json

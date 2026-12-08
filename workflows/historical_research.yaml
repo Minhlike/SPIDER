@@ -1,0 +1,42 @@
+id: historical_research
+version: 1.0.0
+goal: Theo dõi biến động lịch sử địa điểm/sự kiện bằng ảnh vệ tinh đa mốc thời gian
+  và dữ liệu nhiệt.
+inputs:
+- bbox_or_coordinates
+- date_range
+outputs:
+- before_after_imagery
+- thermal_anomalies
+- timeline_csv
+scope: PUBLIC_RESEARCH
+skills:
+- historical-research
+- evidence-preservation
+tool_ids:
+- copernicus_browser
+- sentinel_hub_eo
+- nasa_worldview
+- nasa_firms
+- usgs_earthexplorer
+dependencies: []
+approval_gates:
+- human_imagery_interpretation
+fallback_ids:
+- openaerialmap
+retry_limit: 2
+token_budget:
+  max_context_tokens: 6000
+  preferred_model_tier: balanced
+api_budget:
+  max_requests: 12
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Save imagery metadata and acquisition UTC per snapshot
+stop_conditions:
+- at least 2 clean cloud-free epochs compared or marked UNKNOWN
+evidence_requirements:
+  min_independent_sources: 2
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: UNKNOWN

@@ -1,0 +1,45 @@
+id: investigation_report
+version: 1.0.0
+goal: Tổng hợp báo cáo điều tra cuối cùng bằng tiếng Việt, rõ mức tin cậy và phụ lục
+  Chain of Custody.
+inputs:
+- case_id
+- verified_evidence_matrix
+- timeline_csv
+- hypotheses_ach
+outputs:
+- final_report_md
+- executive_summary
+scope: LOCAL_WORKSPACE
+skills:
+- investigation-reporting
+- evidence-preservation
+- ai-fact-checking
+tool_ids:
+- spider_evidence_store
+- spider_mcp_stdio
+- berkeley_protocol
+- zotero_org
+dependencies:
+- evidence_quality_audit
+approval_gates:
+- human_approval_before_external_publish
+fallback_ids:
+- datawrapper
+retry_limit: 1
+token_budget:
+  max_context_tokens: 8000
+  preferred_model_tier: frontier_verify
+api_budget:
+  max_requests: 0
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Generate report draft only after evidence_quality_audit passes
+stop_conditions:
+- all findings traceable to Evidence ID
+- UNKNOWN gaps explicitly listed
+evidence_requirements:
+  min_independent_sources: 2
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: INSUFFICIENT_EVIDENCE

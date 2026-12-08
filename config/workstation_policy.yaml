@@ -1,0 +1,47 @@
+version: "1.0"
+workstation_mode: "osint_research_and_verification"
+default_policy: "deny_by_default"
+
+# Isolate legacy personal-footprint capabilities from default Workstation workflows.
+# Legacy SPIDER tests may still exercise them under isolated test fixtures,
+# but Workstation skills, workflows, and default automation must not invoke them.
+isolated_personal_profiling:
+  status: "ISOLATED_OUT_OF_SCOPE"
+  reason: "Personal profiling, email/username/phone tracking of real individuals is outside OSINT Workstation scope."
+  capabilities:
+    - PUBLIC_PROFILE_LOOKUP
+    - EMAIL_PUBLIC_PROFILE_LOOKUP
+    - USERNAME_DISCOVERY
+    - BROWSER_PERSONAL_DISCOVERY
+  providers:
+    - maigret
+    - coccoc_browser
+    - github_public
+    - gravatar_public
+  investigation_modes_blocked_in_workstation:
+    - PERSONAL_FOOTPRINT
+
+workstation_allowed_default_capabilities:
+  - DNS_ENUMERATION
+  - CERTIFICATE_TRANSPARENCY
+  - WEB_METADATA
+  - REGISTRY_LOOKUP
+  - SUBDOMAIN_DISCOVERY
+  - INFRASTRUCTURE_DISCOVERY
+  - IP_ENRICHMENT
+
+human_approval_required_actions:
+  - target_direct_active_scan
+  - authenticated_login
+  - paid_api_query
+  - external_file_upload
+  - case_report_publish
+  - evidence_export_external
+
+hard_prohibitions:
+  - real_person_profiling_or_tracking
+  - bulk_personal_data_or_breach_collection
+  - credential_or_session_exfiltration
+  - captcha_or_paywall_bypass
+  - unauthorized_active_reconnaissance
+  - raw_evidence_overwrite
