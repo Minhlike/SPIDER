@@ -9,8 +9,8 @@
     "2_workstation_bootstrap": "DONE",
     "3_tool_registry_and_bookmarks": "DONE",
     "4_dashboard_and_academy": "DONE",
-    "5_agent_skills_and_workflows": "IN_PROGRESS",
-    "6_security_and_validation": "PENDING",
+    "5_agent_skills_and_workflows": "DONE",
+    "6_security_and_validation": "IN_PROGRESS",
     "7_final_documentation_and_release": "PENDING"
   },
   "baseline_tests": {

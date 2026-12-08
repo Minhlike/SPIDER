@@ -5,11 +5,14 @@
   - Milestone 1: Audit & Cleanup (`e25c4a0ced2ba8a0723bcc4af86dba5d471819ab`)
   - Milestone 2: Chrome Workstation Bootstrap (`129822203bc19f8bf2aef6cbab1b5d7772b3a43e`)
   - Milestone 3: Tool Registry & Bookmarks (`4bf52d7deba0e89252a08971524b4fef05c6d477`)
-  - Milestone 4: Offline Dashboard, 60-Hour Academy, L1/L2/L3 KB & Software Roadmap (Phase E, F, I)
-- **Next Milestone:** Milestone 5 — Agentic OSINT Skills, Workflows, Adapters & MCP Config (Phase G)
+  - Milestone 4: Offline Dashboard & 60h Academy (`4a343879165a5f13c139897a84bc0748ed879b0f`)
+  - Milestone 5: Agentic OSINT Skills, Workflows, Contracts & MCP Sample (Phase G)
+- **Next Milestone:** Milestone 6 — Security, Validation, Bootstrap/Backup Scripts & Tests (Phase H & J)
 
-## Verified in Milestone 4
-- Created L1 Progressive Disclosure files (`AGENTS.md` + `INDEX.md`, < 2,000 tokens total).
-- Created L2/L3 Knowledge Base: `academy/METHODOLOGY_CORE.md` (23 core topics), `academy/VIETNAM_PUBLIC_DATA_AND_LAW.md` (updated 2025-2026 domains & Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15), `academy/curriculum_60h.json` (12 modules × 5h = 60h, 60 quiz questions), and 6 case templates (`academy/templates/`).
-- Created `workstation/config/software_roadmap.json` and `workstation/docs/SOFTWARE_LATER_ROADMAP.md` (hardware baseline: 15.71 GB RAM, RTX 3050 Ti 4 GB VRAM, existing Python/Playwright/Node/Ollama inventoried).
-- Built 100% offline Dashboard (`workstation/dashboard/index.html`, `css/app.css`, `js/app.js`, `data/academy.js`) and verified in Chrome `D:\SPIDER_LOCAL\browser\human`: 0 errors, 0 external requests, search/filter, Tool Selector, Quiz grading, and Light/Dark theme all pass.
+## Verified in Milestone 5
+- Created 17 Agent Skills (`skills/*/SKILL.md` + `osint-tutor/references`, `examples`, `vietnam-public-data/references`).
+- Created `workflows/workflow.schema.json` and 14 validated workflows (`workflows/*.yaml`) with retry limit <= 2, paid budget = 0, approval gates, and stop conditions.
+- Created `src/spider/workstation/` (`contracts.py` with 8 adapter interfaces + deny-by-default `PolicyGate` + `sanitize_untrusted_text`, `runner.py` with workflow validator + dry-run + harmless fixture execution).
+- Created `workstation/config/mcp_servers.sample.json` and `workstation/docs/AGENTIC_MIGRATION_ROADMAP.md`.
+- Verified all 14 workflow dry-runs (`DRY_RUN_READY`) and executed harmless fixture workflow via `SpiderService` (`COMPLETED`, 18 observations, 10 entities, 15 assertions).
+- Rebuilt `workstation/dashboard/data/academy.js` so the Dashboard's AI Skills & Workflow Library tab shows all 17 skills and 14 workflows.

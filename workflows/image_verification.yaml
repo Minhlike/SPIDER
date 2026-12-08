@@ -1,0 +1,42 @@
+id: image_verification
+version: 1.0.0
+goal: Xác minh nguồn gốc, mốc xuất hiện sớm nhất, chữ ký C2PA và dấu vết chỉnh sửa
+  của hình ảnh công khai.
+inputs:
+- public_image_path_or_url
+outputs:
+- earliest_seen_date
+- c2pa_status
+- forensic_notes
+- confidence_level
+scope: PUBLIC_RESEARCH
+skills:
+- image-video-verification
+- evidence-preservation
+tool_ids:
+- tineye
+- google_lens
+- yandex_images
+- c2pa_verify
+- forensically
+dependencies: []
+approval_gates:
+- human_approval_before_external_image_upload
+fallback_ids:
+- bing_visual_search
+retry_limit: 2
+token_budget:
+  max_context_tokens: 4000
+  preferred_model_tier: fast
+api_budget:
+  max_requests: 10
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Hash input image before reverse search
+stop_conditions:
+- earliest source identified or all reverse engines exhausted
+evidence_requirements:
+  min_independent_sources: 2
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: UNKNOWN

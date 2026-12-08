@@ -1,0 +1,43 @@
+id: public_dataset_analysis
+version: 1.0.0
+goal: Làm sạch, đối chiếu và trực quan hóa tập dữ liệu công khai bằng script cục bộ
+  có kiểm soát.
+inputs:
+- public_csv_or_json_dataset
+outputs:
+- cleaned_summary
+- charts
+- validation_log
+scope: LOCAL_WORKSPACE
+skills:
+- document-analysis
+- evidence-preservation
+tool_ids:
+- vn_cuc_thong_ke
+- world_bank_data
+- un_comtrade
+- rawgraphs
+- datawrapper
+- regex101
+dependencies: []
+approval_gates:
+- human_approval_before_external_chart_upload
+fallback_ids:
+- cyberchef
+retry_limit: 2
+token_budget:
+  max_context_tokens: 5000
+  preferred_model_tier: fast
+api_budget:
+  max_requests: 5
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Hash input dataset before script parsing
+stop_conditions:
+- schema and row counts reconciled
+- no PII uploaded
+evidence_requirements:
+  min_independent_sources: 1
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: INSUFFICIENT_EVIDENCE

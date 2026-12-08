@@ -1,0 +1,43 @@
+id: chronolocation
+version: 1.0.0
+goal: Ước lượng và kiểm chứng thời gian chụp ảnh qua góc mặt trời, bóng đổ 3D, múi
+  giờ và thời tiết quá khứ.
+inputs:
+- coordinates
+- image_with_shadows_or_weather
+outputs:
+- time_window_utc
+- local_time
+- weather_match
+scope: PUBLIC_RESEARCH
+skills:
+- chronolocation
+- landscape-geolocation
+tool_ids:
+- suncalc
+- shademap
+- timeanddate
+- nasa_worldview
+dependencies:
+- landscape_geolocation
+approval_gates:
+- human_shadow_geometry_review
+fallback_ids:
+- shadowmap
+retry_limit: 2
+token_budget:
+  max_context_tokens: 5000
+  preferred_model_tier: balanced
+api_budget:
+  max_requests: 10
+  cache_first: true
+paid_budget_default: 0
+checkpoint_policy: Record shadow angle assumptions before SunCalc query
+stop_conditions:
+- sun azimuth & weather corroborated
+- ambiguous cases labeled wide window
+evidence_requirements:
+  min_independent_sources: 2
+  require_sha256: true
+  allow_raw_overwrite: false
+  missing_evidence_label: UNKNOWN

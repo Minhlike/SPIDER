@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://spider-osint.local/schemas/workflow.schema.json",
+  "title": "SPIDER Agentic OSINT Workflow Schema",
+  "type": "object",
+  "required": [
+    "id",
+    "version",
+    "goal",
+    "inputs",
+    "outputs",
+    "scope",
+    "skills",
+    "tool_ids",
+    "dependencies",
+    "approval_gates",
+    "fallback_ids",
+    "retry_limit",
+    "token_budget",
+    "api_budget",
+    "paid_budget_default",
+    "checkpoint_policy",
+    "stop_conditions",
+    "evidence_requirements"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "version": { "type": "string", "minLength": 1 },
+    "goal": { "type": "string", "minLength": 1 },
+    "inputs": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "outputs": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "scope": { "type": "string", "minLength": 1 },
+    "skills": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "tool_ids": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "dependencies": { "type": "array", "items": { "type": "string" } },
+    "approval_gates": { "type": "array", "items": { "type": "string" } },
+    "fallback_ids": { "type": "array", "items": { "type": "string" } },
+    "retry_limit": { "type": "integer", "minimum": 0, "maximum": 2 },
+    "token_budget": {
+      "type": "object",
+      "required": ["max_context_tokens", "preferred_model_tier"],
+      "properties": {
+        "max_context_tokens": { "type": "integer", "minimum": 1000 },
+        "preferred_model_tier": { "type": "string", "enum": ["fast", "balanced", "frontier_verify"] }
+      }
+    },
+    "api_budget": {
+      "type": "object",
+      "required": ["max_requests", "cache_first"],
+      "properties": {
+        "max_requests": { "type": "integer", "minimum": 0 },
+        "cache_first": { "type": "boolean" }
+      }
+    },
+    "paid_budget_default": { "type": "number", "const": 0 },
+    "checkpoint_policy": { "type": "string", "minLength": 1 },
+    "stop_conditions": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "evidence_requirements": {
+      "type": "object",
+      "required": ["min_independent_sources", "require_sha256", "allow_raw_overwrite", "missing_evidence_label"],
+      "properties": {
+        "min_independent_sources": { "type": "integer", "minimum": 1 },
+        "require_sha256": { "type": "boolean", "const": true },
+        "allow_raw_overwrite": { "type": "boolean", "const": false },
+        "missing_evidence_label": { "type": "string", "enum": ["UNKNOWN", "INSUFFICIENT_EVIDENCE"] }
+      }
+    }
+  }
+}
