@@ -8,8 +8,8 @@
     "1_audit_and_cleanup": "DONE",
     "2_workstation_bootstrap": "DONE",
     "3_tool_registry_and_bookmarks": "DONE",
-    "4_dashboard_and_academy": "IN_PROGRESS",
-    "5_agent_skills_and_workflows": "PENDING",
+    "4_dashboard_and_academy": "DONE",
+    "5_agent_skills_and_workflows": "IN_PROGRESS",
     "6_security_and_validation": "PENDING",
     "7_final_documentation_and_release": "PENDING"
   },

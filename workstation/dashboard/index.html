@@ -2,18 +2,56 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <title>SPIDER OSINT Workstation — Đang khởi tạo</title>
-  <style>
-    body { font-family: Segoe UI, sans-serif; background: #0f172a; color: #e2e8f0; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; }
-    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 32px; max-width: 560px; }
-    h1 { margin-top: 0; color: #38bdf8; }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPIDER OSINT Workstation — Bảng điều khiển Ngoại tuyến</title>
+  <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-  <div class="card">
-    <h1>SPIDER OSINT Workstation</h1>
-    <p>Hồ sơ Chrome độc lập đã được khởi tạo tại <code>D:\SPIDER_LOCAL\browser\human</code>.</p>
-    <p>Dashboard đầy đủ sẽ được nạp tại vị trí này trong Milestone 4.</p>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">S</div>
+        <div>
+          <div class="brand-title">SPIDER Workstation</div>
+          <div class="brand-sub">OSINT &amp; Agentic Ready v1.0</div>
+        </div>
+      </div>
+      <ul class="nav-list" id="nav-list"></ul>
+      <div class="sidebar-meta" id="sidebar-meta"></div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-title">
+          <h1>SPIDER OSINT Workstation</h1>
+          <p>Hồ sơ Chrome độc lập • Tiếng Việt • 100% Offline • Không Telemetry</p>
+        </div>
+        <div class="topbar-actions">
+          <a class="btn" href="http://127.0.0.1:8876/" target="_blank" rel="noopener noreferrer">SPIDER Engine UI (8876)</a>
+          <button class="btn" id="btn-theme">Đổi Sáng / Tối</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="tab-start" class="tab-panel"></section>
+        <section id="tab-catalog" class="tab-panel tab-hidden"></section>
+        <section id="tab-selector" class="tab-panel tab-hidden"></section>
+        <section id="tab-vietnam" class="tab-panel tab-hidden"></section>
+        <section id="tab-ai" class="tab-panel tab-hidden"></section>
+        <section id="tab-academy" class="tab-panel tab-hidden"></section>
+        <section id="tab-practice" class="tab-panel tab-hidden"></section>
+        <section id="tab-checklist" class="tab-panel tab-hidden"></section>
+        <section id="tab-skills" class="tab-panel tab-hidden"></section>
+        <section id="tab-templates" class="tab-panel tab-hidden"></section>
+        <section id="tab-extensions" class="tab-panel tab-hidden"></section>
+        <section id="tab-software" class="tab-panel tab-hidden"></section>
+        <section id="tab-progress" class="tab-panel tab-hidden"></section>
+      </main>
+    </div>
   </div>
+
+  <script src="data/catalog.js"></script>
+  <script src="data/academy.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,79 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-08",
+  "hardware_baseline": {
+    "os": "Microsoft Windows 11 Home 10.0.26300",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12500H (16 logical)",
+    "ram_gb": 15.71,
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU (4 GB VRAM) + Intel Iris Xe",
+    "disk_free_gb": { "C": 18.62, "D": 60.88 }
+  },
+  "already_installed_inventory": [
+    { "name": "Python 3.12.8 & uv", "location": "C:\\Users\\Acer\\AppData\\Local\\Programs\\Python\\Python312", "note": "Đã có sẵn + SPIDER runtime/venv" },
+    { "name": "Playwright 1.58.0 + Chromium", "location": "D:\\PhanMem_Tools\\SPIDER\\runtime\\playwright", "note": "Đã cài sẵn trong SPIDER venv" },
+    { "name": "BeautifulSoup4, httpx, dnspython, lxml, ExifRead, Pillow", "location": "SPIDER runtime/venv", "note": "Đã có sẵn; không cài lại" },
+    { "name": "Node.js & npm", "location": "C:\\Program Files\\nodejs\\node.exe", "note": "Sẵn sàng chạy MCP Node servers nếu cần sau này" },
+    { "name": "Git & GitHub CLI (gh)", "location": "C:\\Program Files\\Git & GitHub CLI", "note": "Đã đăng nhập tài khoản Minhlike" },
+    { "name": "Ollama", "location": "D:\\Ollama\\app\\ollama.exe", "note": "Đã tồn tại trên máy; không tải thêm model ở giai đoạn setup" }
+  ],
+  "categories": [
+    {
+      "id": "FORENSICS",
+      "name": "Pháp chứng Ảnh, Video & Tệp (Forensics)",
+      "items": [
+        { "name": "ExifTool", "priority": "P1", "cost": "FREE", "platform": "Windows CLI", "source": "https://exiftool.org/", "ram_disk": "< 50 MB RAM, < 20 MB đĩa", "automation": "HIGH (JSON CLI -j)", "purpose": "Đọc/kiểm tra EXIF, XMP, IPTC, QuickTime offline chính xác nhất." },
+        { "name": "FFmpeg", "priority": "P1", "cost": "FREE", "platform": "Windows CLI", "source": "https://ffmpeg.org/", "ram_disk": "200 MB–1 GB RAM, ~150 MB đĩa", "automation": "HIGH (CLI trích I-frame, hash, spectrogram)", "purpose": "Tách khung hình chuẩn xác, kiểm tra luồng media và trích âm thanh." },
+        { "name": "MediaInfo", "priority": "P2", "cost": "FREE", "platform": "Windows GUI/CLI", "source": "https://mediaarea.net/MediaInfo", "ram_disk": "< 100 MB RAM, ~30 MB đĩa", "automation": "HIGH (--Output=JSON)", "purpose": "Kiểm tra codec, container, bitrate và encoder metadata của video/audio." },
+        { "name": "ImageMagick", "priority": "P2", "cost": "FREE", "platform": "Windows CLI", "source": "https://imagemagick.org/", "ram_disk": "100–500 MB RAM, ~120 MB đĩa", "automation": "HIGH (CLI compare/identify)", "purpose": "So sánh sai khác ảnh và xử lý hàng loạt phục vụ kiểm chứng." },
+        { "name": "Audacity", "priority": "P2", "cost": "FREE", "platform": "Windows GUI", "source": "https://www.audacityteam.org/", "ram_disk": "200–500 MB RAM, ~100 MB đĩa", "automation": "LOW (GUI)", "purpose": "Quan sát phổ tần số spectrogram, ENF và dấu vết cắt ghép âm thanh." },
+        { "name": "GIMP", "priority": "P3", "cost": "FREE", "platform": "Windows GUI", "source": "https://www.gimp.org/", "ram_disk": "400 MB–1.5 GB RAM, ~700 MB đĩa", "automation": "LOW (GUI)", "purpose": "Phóng đại lớp ảnh, đối chiếu kênh màu và phối cảnh thủ công." },
+        { "name": "StegSolve / zsteg / Binwalk", "priority": "P3", "cost": "FREE", "platform": "Java/Ruby/Python", "source": "https://github.com/ReFirmLabs/binwalk", "ram_disk": "< 300 MB RAM", "automation": "MEDIUM (Binwalk/zsteg CLI)", "purpose": "Chỉ cài khi thực hành CTF hoặc phân tích file nhúng nâng cao." },
+        { "name": "Autopsy", "priority": "DEFER", "cost": "FREE", "platform": "Windows GUI", "source": "https://www.autopsy.com/", "ram_disk": "2–4 GB RAM, > 2 GB đĩa", "automation": "LOW", "purpose": "Chỉ cần cho điều tra ảnh đĩa DFIR đầy đủ; quá nặng cho OSINT thông thường." }
+      ]
+    },
+    {
+      "id": "GEOINT",
+      "name": "Bản đồ & Phân tích Không gian (GEOINT)",
+      "items": [
+        { "name": "Google Earth Pro (Desktop)", "priority": "P1", "cost": "FREE", "platform": "Windows Desktop", "source": "https://www.google.com/earth/versions/#earth-pro", "ram_disk": "500 MB–1.5 GB RAM, ~250 MB đĩa", "automation": "LOW (GUI + KML/KMZ)", "purpose": "Xem Historical Imagery nhiều thập kỷ và đo góc nhìn 3D mượt hơn bản web." },
+        { "name": "QGIS", "priority": "P2", "cost": "FREE", "platform": "Windows Desktop", "source": "https://qgis.org/", "ram_disk": "1–3 GB RAM, ~2 GB đĩa", "automation": "MEDIUM (PyQGIS / GDAL)", "purpose": "Chồng lớp ảnh vệ tinh, dữ liệu OSM Việt Nam và bản đồ chuyên đề offline." }
+      ]
+    },
+    {
+      "id": "RESEARCH",
+      "name": "Nghiên cứu, Ghi chú & Lưu trữ (Research)",
+      "items": [
+        { "name": "Zotero + Connector", "priority": "P1", "cost": "FREE", "platform": "Windows Desktop", "source": "https://www.zotero.org/", "ram_disk": "200–400 MB RAM, ~200 MB đĩa", "automation": "MEDIUM (Better BibTeX / local API)", "purpose": "Quản lý nguồn tài liệu, PDF học thuật và trích dẫn cho báo cáo." },
+        { "name": "Obsidian", "priority": "P1", "cost": "FREE (Personal)", "platform": "Windows Desktop", "source": "https://obsidian.md/", "ram_disk": "250–500 MB RAM, ~250 MB đĩa", "automation": "HIGH (thuần Markdown local)", "purpose": "Ghi chú vụ án bằng Markdown trong D:\\SPIDER_LOCAL\\cases." },
+        { "name": "OpenRefine", "priority": "P2", "cost": "FREE", "platform": "Windows Java/Web local", "source": "https://openrefine.org/", "ram_disk": "500 MB–1.5 GB RAM, ~250 MB đĩa", "automation": "MEDIUM (HTTP API / JSON ops)", "purpose": "Làm sạch và chuẩn hóa bảng CSV/JSON lớn hoàn toàn cục bộ." },
+        { "name": "Gephi", "priority": "P3", "cost": "FREE", "platform": "Windows Java GUI", "source": "https://gephi.org/", "ram_disk": "1–3 GB RAM, ~300 MB đĩa", "automation": "LOW (GUI)", "purpose": "Chỉ cài khi đồ thị SPIDER vượt quá khả năng đọc trực tiếp trên web UI." },
+        { "name": "ArchiveBox", "priority": "P3", "cost": "FREE", "platform": "Python/Docker", "source": "https://archivebox.io/", "ram_disk": "500 MB–2 GB RAM, đĩa lớn", "automation": "HIGH (CLI)", "purpose": "Tạm hoãn cho đến khi cần lưu trữ hàng loạt tự động; hiện dùng SingleFile + ArchiveWeb.page." }
+      ]
+    },
+    {
+      "id": "AUTOMATION",
+      "name": "Tự động hóa & Xử lý Tài liệu (Automation)",
+      "items": [
+        { "name": "Playwright MCP & Chrome DevTools MCP", "priority": "P1", "cost": "FREE", "platform": "Node.js (đã có Node)", "source": "https://github.com/microsoft/playwright-mcp", "ram_disk": "300–800 MB RAM khi chạy browser", "automation": "HIGH (MCP)", "purpose": "Kết nối Agent điều khiển profile D:\\SPIDER_LOCAL\\browser\\agent trong giai đoạn Agentic." },
+        { "name": "Pandas + JupyterLab", "priority": "P2", "cost": "FREE", "platform": "Python venv riêng", "source": "https://jupyter.org/", "ram_disk": "300 MB–1.5 GB RAM", "automation": "HIGH", "purpose": "Chạy notebook phân tích dữ liệu mở (tách khỏi SPIDER core venv)." },
+        { "name": "Tesseract OCR + OCRmyPDF", "priority": "P2", "cost": "FREE", "platform": "Windows Binary + Python", "source": "https://github.com/tesseract-ocr/tesseract", "ram_disk": "200–600 MB RAM", "automation": "HIGH (CLI)", "purpose": "OCR PDF scan tiếng Việt (gói ngôn ngữ vie) phục vụ nghiên cứu văn bản pháp luật/báo cáo." },
+        { "name": "Whisper (faster-whisper)", "priority": "P3", "cost": "FREE", "platform": "Python + CUDA/CPU", "source": "https://github.com/SYSTRAN/faster-whisper", "ram_disk": "1–3 GB VRAM/RAM (bản small/medium)", "automation": "HIGH (CLI/Python)", "purpose": "Chuyển âm thanh/video thành văn bản có timestamp cục bộ trên RTX 3050 Ti." }
+      ]
+    },
+    {
+      "id": "CYBER_AND_WORKFLOW",
+      "name": "Cyber Lab & Workflow Orchestration",
+      "items": [
+        { "name": "Wireshark", "priority": "P2", "cost": "FREE", "platform": "Windows Desktop/tshark", "source": "https://www.wireshark.org/", "ram_disk": "300 MB–1 GB RAM", "automation": "HIGH (tshark CLI)", "purpose": "Phân tích PCAP trong môi trường lab hợp pháp; bổ trợ SPIDER passive cyber adapters." },
+        { "name": "n8n", "priority": "DEFER", "cost": "FAIR_CODE / SELF_HOSTED", "platform": "Node/Docker", "source": "https://n8n.io/", "ram_disk": "500 MB–1.5 GB RAM", "automation": "HIGH", "purpose": "Tạm hoãn: hiện ưu tiên SPIDER deterministic engine + MCP + Python workflows." }
+      ]
+    },
+    {
+      "id": "LOCAL_AI",
+      "name": "Local AI (Đánh giá theo RTX 3050 Ti 4 GB VRAM & 16 GB RAM)",
+      "items": [
+        { "name": "Ollama (đã cài sẵn) — Model 3B–7B Q4_K_M", "priority": "P2", "cost": "FREE", "platform": "Windows Local (D:\\Ollama)", "source": "https://ollama.com/", "ram_disk": "3.5–5 GB VRAM/RAM (Q4); KHÔNG chạy model > 8B khi mở nhiều tab Chrome", "automation": "HIGH (REST API localhost)", "purpose": "Chỉ phù hợp phân loại, trích xuất và tóm tắt văn bản ngắn offline; tác vụ suy luận mâu thuẫn phức tạp vẫn nên dùng cloud frontier hoặc kiểm chứng người dùng." }
+      ]
+    }
+  ]
+}
