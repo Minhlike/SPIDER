@@ -15,7 +15,7 @@
       "pin_to_toolbar": true,
       "purpose_vi": "Chặn tracker và malvertising nhẹ theo chuẩn Manifest V3, bảo vệ vệ sinh trình duyệt khi mở nguồn lạ.",
       "privacy_note_vi": "Xử lý 100% cục bộ, không thu thập dữ liệu duyệt web.",
-      "install_status": "PENDING_USER_CLICK_FROM_STORE"
+      "install_status": "INSTALLED_VERIFIED (v2026.1204.2038 MV3)"
     },
     {
       "id": "mpiodijhokgodhhofbcjdecpffjipkle",
@@ -28,7 +28,7 @@
       "pin_to_toolbar": true,
       "purpose_vi": "Lưu nguyên vẹn trang web đang mở thành 1 file HTML tự chứa để bảo quản chứng cứ offline.",
       "privacy_note_vi": "Lưu trực tiếp xuống máy local; không gửi dữ liệu lên server ngoài.",
-      "install_status": "PENDING_USER_CLICK_FROM_STORE"
+      "install_status": "INSTALLED_VERIFIED (v1.44.0 MV3)"
     },
     {
       "id": "cnojnbdhbhnkbcieeekonklommdnndci",
@@ -41,7 +41,7 @@
       "pin_to_toolbar": true,
       "purpose_vi": "Chuột phải tìm kiếm ngược ảnh trên Google, Bing, Yandex, TinEye nhanh chóng.",
       "privacy_note_vi": "Chỉ gửi ảnh được chọn tới công cụ tìm kiếm ngược bạn kích hoạt.",
-      "install_status": "PENDING_USER_CLICK_FROM_STORE"
+      "install_status": "INSTALLED_VERIFIED (v8.5.4 MV3)"
     },
     {
       "id": "mhccpoafgdgbhnjfhkcmgknndkeenfhe",
@@ -54,27 +54,27 @@
       "pin_to_toolbar": true,
       "purpose_vi": "Tách keyframe video, kiểm tra metadata, kính lúp pháp chứng và tìm kiếm ngược.",
       "privacy_note_vi": "Chỉ gửi URL/frame khi người dùng kích hoạt công cụ kiểm chứng tương ứng.",
-      "install_status": "PENDING_USER_CLICK_FROM_STORE"
+      "install_status": "INSTALLED_VERIFIED (v0.94 MV3)"
     },
     {
-      "id": "fpnimgjkechifekpjdtciccnadebhdkj",
+      "id": "fpnmgdkabkmnadcjpehmlllkndpkmiak",
       "name": "Wayback Machine",
       "publisher": "Internet Archive",
       "category": "Web Archives",
-      "store_url": "https://chromewebstore.google.com/detail/wayback-machine/fpnimgjkechifekpjdtciccnadebhdkj",
+      "store_url": "https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak",
       "source_repo": "https://archive.org/",
       "recommended_permission": "On Click (TẮT tự động kiểm tra mọi URL ở nền để giữ OPSEC)",
       "pin_to_toolbar": true,
       "purpose_vi": "Kiểm tra bản lưu trang 404/đã sửa và chụp bản lưu công khai trên Wayback Machine.",
       "privacy_note_vi": "Lưu ý tắt auto-check nền để không gửi mọi URL đang duyệt về archive.org.",
-      "install_status": "PENDING_USER_CLICK_FROM_STORE"
+      "install_status": "INSTALLED_VERIFIED (v3.4.8 MV3)"
     },
     {
-      "id": "fihkakfobkmkjojdkdkkkmppjedoeike",
+      "id": "fpeoodllldobpkbkabpblcfaogecpndd",
       "name": "ArchiveWeb.page",
       "publisher": "Webrecorder",
       "category": "Web Archives & Evidence",
-      "store_url": "https://chromewebstore.google.com/detail/archivewebpage/fihkakfobkmkjojdkdkkkmppjedoeike",
+      "store_url": "https://chromewebstore.google.com/detail/webrecorder-archivewebpag/fpeoodllldobpkbkabpblcfaogecpndd",
       "source_repo": "https://github.com/webrecorder/archiveweb.page",
       "recommended_permission": "On Click (chỉ ghi lại tab khi người dùng bật chế độ Record)",
       "pin_to_toolbar": true,
@@ -83,17 +83,17 @@
       "install_status": "PENDING_USER_CLICK_FROM_STORE"
     },
     {
-      "id": "iplffkdpngilpfiihhkkickfckjpiofd",
+      "id": "iplffkdpngmdjhlpjmppncnlhomiipha",
       "name": "Unpaywall",
       "publisher": "OurResearch",
       "category": "Academic Search",
-      "store_url": "https://chromewebstore.google.com/detail/unpaywall/iplffkdpngilpfiihhkkickfckjpiofd",
+      "store_url": "https://chromewebstore.google.com/detail/unpaywall/iplffkdpngmdjhlpjmppncnlhomiipha",
       "source_repo": "https://unpaywall.org/",
       "recommended_permission": "On Click hoặc chỉ trên các trang tạp chí khoa học",
       "pin_to_toolbar": false,
       "purpose_vi": "Tìm bản PDF truy cập mở hợp pháp cho bài báo khoa học có DOI.",
       "privacy_note_vi": "Chỉ truy vấn DOI bài báo khoa học hợp pháp, không vượt paywall trái phép.",
-      "install_status": "PENDING_USER_CLICK_FROM_STORE"
+      "install_status": "INSTALLED_VERIFIED (v3.99 MV3)"
     },
     {
       "id": "gppongmhjkpfnbhagpmjfkannfbllamg",
@@ -106,7 +106,7 @@
       "pin_to_toolbar": true,
       "purpose_vi": "Nhận diện thụ động CMS, framework, CDN, máy chủ web của trang đang mở.",
       "privacy_note_vi": "Khuyến nghị đặt Site Access = On Click và tắt chia sẻ dữ liệu thống kê.",
-      "install_status": "PENDING_USER_CLICK_FROM_STORE"
+      "install_status": "INSTALLED_VERIFIED (v6.12.9 MV3)"
     }
   ],
   "deferred_extensions": [
