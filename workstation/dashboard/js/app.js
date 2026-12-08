@@ -642,9 +642,12 @@
     const el = document.getElementById("tab-extensions");
     const exts = (DATA.extensions && DATA.extensions.extensions) || [];
     el.innerHTML = `
-      <div class="info-box">
-        <strong>Bộ tối thiểu 8 Chrome Extensions chính thức:</strong> Cài trực tiếp từ Chrome Web Store trong hồ sơ <code>SPIDER OSINT Workstation</code>.
-        Ưu tiên đặt quyền <strong>On Click / Specific Sites</strong> và pin các extension thường dùng lên thanh công cụ.
+      <div class="info-box" style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+        <div>
+          <strong>Bộ tối thiểu 8 Chrome Extensions chính thức:</strong> Cài trực tiếp từ Chrome Web Store trong hồ sơ <code>SPIDER OSINT Workstation</code>.
+          Ưu tiên đặt quyền <strong>On Click / Specific Sites</strong> và pin các extension thường dùng lên thanh công cụ.
+        </div>
+        <button class="btn btn-primary" id="btn-open-all-stores">Mở cả 8 trang Store để cài nhanh</button>
       </div>
       <div class="grid-cards">
         ${exts.map((x) => `
@@ -667,6 +670,11 @@
         `).join("")}
       </div>
     `;
+    document.getElementById("btn-open-all-stores").addEventListener("click", () => {
+      exts.forEach((x) => {
+        if (x.store_url) window.open(x.store_url, "_blank", "noopener,noreferrer");
+      });
+    });
   }
 
   function renderSoftwareTab() {
