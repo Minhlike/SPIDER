@@ -2,8 +2,9 @@
   "project": "SPIDER OSINT WORKSTATION & AGENTIC OSINT v1.0",
   "branch": "codex/osint-workstation",
   "base_commit": "bbcac7a",
-  "updated_at": "2026-12-08T15:40:00+07:00",
-  "overall_status": "IN_PROGRESS",
+  "updated_at": "2026-12-08T16:15:00+07:00",
+  "overall_status": "PARTIAL",
+  "overall_status_note": "All automated Workstation, Dashboard, Registry, Academy, Skills, Workflows, Security, Bootstrap, and 578 offline tests PASSED. 8 Chrome Web Store extensions require one-time user confirmation click on Chrome Store dialog.",
   "milestones": {
     "1_audit_and_cleanup": "DONE",
     "2_workstation_bootstrap": "DONE",
@@ -11,20 +12,36 @@
     "4_dashboard_and_academy": "DONE",
     "5_agent_skills_and_workflows": "DONE",
     "6_security_and_validation": "DONE",
-    "7_final_documentation_and_release": "IN_PROGRESS"
+    "7_final_documentation_and_release": "DONE"
   },
-  "baseline_tests": {
-    "offline_unit_contract_integrity_security_resilience": "391 passed (74.90s)",
-    "offline_integration_ui_e2e": "179 passed (273.51s)",
-    "total_offline_passed": 570,
-    "final_full_offline_passed": 578,
-    "final_full_offline_seconds": 304.71,
+  "metrics": {
+    "curated_tools": 188,
+    "chrome_bookmarks_synced": 274,
+    "chrome_bookmark_folders": 35,
+    "saved_tab_groups": 13,
+    "extensions_manifest_count": 8,
+    "extensions_installed_in_chrome": 0,
+    "agent_skills": 17,
+    "workflows": 14,
+    "academy_hours": 60,
+    "academy_modules": 12,
+    "academy_quiz_questions": 60,
+    "cleanup_git_bytes_removed": 131840198,
+    "cleanup_disk_bytes_removed": 45833926
+  },
+  "tests": {
+    "offline_regression_passed": 578,
+    "offline_regression_failed": 0,
+    "offline_regression_skipped": 0,
+    "offline_regression_seconds": 304.71,
     "live_smoke": "NOT_RUN"
   },
   "workstation_paths": {
     "repo_root": "D:\\PhanMem_Tools\\SPIDER",
     "local_runtime_root": "D:\\SPIDER_LOCAL",
     "human_chrome_dir": "D:\\SPIDER_LOCAL\\browser\\human",
-    "agent_chrome_dir": "D:\\SPIDER_LOCAL\\browser\\agent"
+    "agent_chrome_dir": "D:\\SPIDER_LOCAL\\browser\\agent",
+    "desktop_shortcut": "C:\\Users\\Acer\\OneDrive - actvn.edu.vn\\Desktop\\SPIDER OSINT Workstation.lnk",
+    "dashboard_url": "file:///D:/PhanMem_Tools/SPIDER/workstation/dashboard/index.html"
   }
 }

@@ -1,17 +1,14 @@
-# SPIDER OSINT Workstation — Checkpoint
+# SPIDER OSINT Workstation — Final Checkpoint
 
 - **Branch:** `codex/osint-workstation`
-- **Completed Milestones:**
-  - Milestone 1: Audit & Cleanup (`e25c4a0ced2ba8a0723bcc4af86dba5d471819ab`)
-  - Milestone 2: Chrome Workstation Bootstrap (`129822203bc19f8bf2aef6cbab1b5d7772b3a43e`)
-  - Milestone 3: Tool Registry & Bookmarks (`4bf52d7deba0e89252a08971524b4fef05c6d477`)
-  - Milestone 4: Offline Dashboard & 60h Academy (`4a343879165a5f13c139897a84bc0748ed879b0f`)
-  - Milestone 5: Agentic OSINT Skills & Workflows (`3fe32debb9d371507b3840d9265e8b873be03a94`)
-  - Milestone 6: Security, Immutability, Bootstrap & Full Regression Tests
-- **Next Milestone:** Milestone 7 — Final Report & Release Draft PR
+- **All 7 Milestones:** DONE
+- **Overall Status:** `PARTIAL` (automated build/verification complete; 8 Chrome Web Store extensions await user's 1-click Store confirmation inside `SPIDER OSINT Workstation` Chrome profile).
 
-## Verified in Milestone 6
-- Added `src/spider/workstation/evidence.py` (immutable SHA-256 evidence records, refuses overwrite).
-- Added idempotent `workstation/scripts/bootstrap_workstation.ps1` and verified 2 consecutive runs + safe non-sensitive backup at `D:\SPIDER_LOCAL\backups\workstation_20261208`.
-- Added `tests/unit/test_workstation.py`, `tests/integration/test_workstation_e2e.py`, and `tests/fixtures/workstation/sample_case.json`.
-- Full offline regression test suite passed after final edit: **578 passed, 0 failed, 0 skipped in 304.71s** (`test_live_smoke.py` excluded as live Internet test).
+## Delivered Summary
+1. `docs/CLEANUP_REPORT.md` — `-125.73 MB` Git tracked binary bloat removed; personal profiling isolated in `config/workstation_policy.yaml`.
+2. Isolated Chrome profile `D:\SPIDER_LOCAL\browser\human` (`chrome://version` verified) + Desktop shortcut `SPIDER OSINT Workstation.lnk` + prepared agent profile `D:\SPIDER_LOCAL\browser\agent`.
+3. `config/tool_registry.json` (188 tools), `workstation/bookmarks/spider_osint_bookmarks.html`, 274 synced Chrome bookmarks, 13 Saved Tab Group folders (`Tab Groups`), `extensions_manifest.json` (8 extensions).
+4. Offline Dashboard (`workstation/dashboard/index.html`) + 23-topic `academy/METHODOLOGY_CORE.md` + `academy/VIETNAM_PUBLIC_DATA_AND_LAW.md` + 60h curriculum (`60` quiz questions) + 6 Case Templates + `SOFTWARE_LATER_ROADMAP.md`.
+5. 17 Agent Skills (`skills/*/SKILL.md`) + 14 Workflows (`workflows/*.yaml`) + `src/spider/workstation/` contracts/PolicyGate/dry-run/evidence + `mcp_servers.sample.json`.
+6. Full offline regression passed: **578 passed, 0 failed, 0 skipped in 304.71s**.
+7. `reports/FINAL_REPORT.md` + `reports/STATUS.json` + Draft PR on GitHub (`Minhlike/SPIDER`).
