@@ -6,8 +6,8 @@
   "overall_status": "IN_PROGRESS",
   "milestones": {
     "1_audit_and_cleanup": "DONE",
-    "2_workstation_bootstrap": "IN_PROGRESS",
-    "3_tool_registry_and_bookmarks": "PENDING",
+    "2_workstation_bootstrap": "DONE",
+    "3_tool_registry_and_bookmarks": "IN_PROGRESS",
     "4_dashboard_and_academy": "PENDING",
     "5_agent_skills_and_workflows": "PENDING",
     "6_security_and_validation": "PENDING",

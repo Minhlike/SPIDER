@@ -1,0 +1,20 @@
+{
+  "profile_role": "agent_isolated_browser",
+  "user_data_dir": "D:\\SPIDER_LOCAL\\browser\\agent",
+  "human_user_data_dir_must_never_share": "D:\\SPIDER_LOCAL\\browser\\human",
+  "status": "PREPARED_NOT_LAUNCHED",
+  "launch_policy": {
+    "share_human_cookies": false,
+    "share_human_session": false,
+    "enable_persistent_remote_debugging": false,
+    "disable_browser_security": false,
+    "auto_bypass_captcha": false,
+    "headless_default": true,
+    "max_concurrent_tabs": 3,
+    "allowed_origins_policy": "config/workstation_policy.yaml"
+  },
+  "mcp_reference_configs": {
+    "playwright_mcp_template": "workstation/config/mcp_servers.sample.json",
+    "chrome_devtools_mcp_note": "On-demand only; never enable permanent remote-debugging on human shortcut."
+  }
+}

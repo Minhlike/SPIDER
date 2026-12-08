@@ -1,18 +1,15 @@
 # SPIDER OSINT Workstation — Checkpoint
 
 - **Branch:** `codex/osint-workstation`
-- **Current Milestone:** Milestone 1 — Audit & Cleanup (Phase A)
-- **Next Milestone:** Milestone 2 — Chrome Workstation Bootstrap (Phase B)
+- **Completed Milestones:**
+  - Milestone 1: Audit & Cleanup (`e25c4a0ced2ba8a0723bcc4af86dba5d471819ab`)
+  - Milestone 2: Chrome Workstation Bootstrap (Phase B)
+- **Next Milestone:** Milestone 3 — Tool Registry & Bookmarks (Phase C)
 
-## Completed in Milestone 1
-- Audited repo (`307` tracked files), local environment (`Python 3.12.8`, `Chrome`, `15.71 GB RAM`), and `spider doctor --json` (`HEALTHY`, 13 providers).
-- Measured baseline offline tests: `391` (unit/contract/integrity/security/resilience) + `179` (integration/ui/e2e) = **570 passed**.
-- Hardened `.gitignore` (recursive `tools/**/*.exe`, `tools/**/*.zip`, `SPIDER_LOCAL/`, `browser/`, `*.db*`, `*.cookie*`, `reports/*` whitelist).
-- Untracked 6 binary/zip files from Git (`~125.73 MB` saved in Git index), removed obsolete `audit_v1.py`, `start_spider.bat`, 3 redundant `.zip` archives, and unused `pyproject.toml` dependencies (`pydantic-settings`, `alembic`).
-- Created `config/workstation_policy.yaml` isolating personal-profiling capabilities from default Workstation workflows.
-- Created `docs/CLEANUP_REPORT.md`.
-
-## Next Actions
-1. Create `D:\SPIDER_LOCAL` layout (`browser/human`, `browser/agent`, `cases`, `backups`, `cache`, `logs`).
-2. Create independent Chrome Human profile and Desktop shortcut `SPIDER OSINT Workstation.lnk`.
-3. Verify personal Chrome profile is untouched and `chrome://version` Profile Path matches `D:\SPIDER_LOCAL\browser\human`.
+## Verified in Milestone 2
+- Created `D:\SPIDER_LOCAL` (`browser\human`, `browser\agent`, `cases`, `evidence`, `backups`, `cache`, `logs`, `config`).
+- Initialized isolated Chrome profile `D:\SPIDER_LOCAL\browser\human` officially via Chrome 158.0.8127.108.
+- Verified `chrome://version` Profile Path = `D:\SPIDER_LOCAL\browser\human\Default`.
+- Configured Bookmark bar, Safe Browsing, Memory Saver, Dark+Blue theme, Sign-in disabled, and blocked Notifications/Location/Camera/Mic permissions via Chrome Settings UI.
+- Created Desktop shortcut `SPIDER OSINT Workstation.lnk` pointing to the isolated profile and local Dashboard URL without permanent remote debugging.
+- Prepared `D:\SPIDER_LOCAL\browser\agent` as isolated future agent profile template (not launched).
