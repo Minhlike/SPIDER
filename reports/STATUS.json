@@ -1,0 +1,28 @@
+{
+  "project": "SPIDER OSINT WORKSTATION & AGENTIC OSINT v1.0",
+  "branch": "codex/osint-workstation",
+  "base_commit": "bbcac7a",
+  "updated_at": "2026-12-08T15:40:00+07:00",
+  "overall_status": "IN_PROGRESS",
+  "milestones": {
+    "1_audit_and_cleanup": "DONE",
+    "2_workstation_bootstrap": "IN_PROGRESS",
+    "3_tool_registry_and_bookmarks": "PENDING",
+    "4_dashboard_and_academy": "PENDING",
+    "5_agent_skills_and_workflows": "PENDING",
+    "6_security_and_validation": "PENDING",
+    "7_final_documentation_and_release": "PENDING"
+  },
+  "baseline_tests": {
+    "offline_unit_contract_integrity_security_resilience": "391 passed (74.90s)",
+    "offline_integration_ui_e2e": "179 passed (273.51s)",
+    "total_offline_passed": 570,
+    "live_smoke": "NOT_RUN_OFFLINE_BASELINE"
+  },
+  "workstation_paths": {
+    "repo_root": "D:\\PhanMem_Tools\\SPIDER",
+    "local_runtime_root": "D:\\SPIDER_LOCAL",
+    "human_chrome_dir": "D:\\SPIDER_LOCAL\\browser\\human",
+    "agent_chrome_dir": "D:\\SPIDER_LOCAL\\browser\\agent"
+  }
+}
