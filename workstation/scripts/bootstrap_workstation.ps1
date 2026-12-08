@@ -25,19 +25,22 @@ foreach ($sub in @("browser\human", "browser\agent", "cases", "evidence", "backu
     }
 }
 
-# 2. Idempotent Desktop shortcut (overwrites only the exact shortcut path, never duplicates)
+# 2. Idempotent Desktop shortcut (places on active Shell Desktop and local Desktop fallback if distinct)
 if (Test-Path $ChromeExe) {
-    $desktopDir = [Environment]::GetFolderPath("Desktop")
-    $lnkPath = Join-Path $desktopDir "SPIDER OSINT Workstation.lnk"
+    $desktopDirs = @([Environment]::GetFolderPath("Desktop"), (Join-Path $env:USERPROFILE "Desktop")) | Select-Object -Unique
     $wsh = New-Object -ComObject WScript.Shell
-    $sc = $wsh.CreateShortcut($lnkPath)
-    $sc.TargetPath = $ChromeExe
-    $sc.Arguments = "--user-data-dir=`"$HumanDir`" --no-first-run --no-default-browser-check `"$DashUrl`""
-    $sc.WorkingDirectory = $LocalRoot
-    $sc.Description = "SPIDER OSINT Workstation - Isolated Chrome Profile"
-    $sc.IconLocation = "$ChromeExe,0"
-    $sc.Save()
-    Write-Output "Verified Desktop shortcut: $lnkPath"
+    foreach ($desktopDir in $desktopDirs) {
+        if (-not (Test-Path $desktopDir)) { continue }
+        $lnkPath = Join-Path $desktopDir "SPIDER OSINT Workstation.lnk"
+        $sc = $wsh.CreateShortcut($lnkPath)
+        $sc.TargetPath = $ChromeExe
+        $sc.Arguments = "--user-data-dir=`"$HumanDir`" --no-first-run --no-default-browser-check `"$DashUrl`""
+        $sc.WorkingDirectory = $LocalRoot
+        $sc.Description = "SPIDER OSINT Workstation - Isolated Chrome Profile"
+        $sc.IconLocation = "$ChromeExe,0"
+        $sc.Save()
+        Write-Output "Verified Desktop shortcut: $lnkPath"
+    }
 } else {
     Write-Warning "Chrome not found at $ChromeExe; skipped shortcut creation."
 }
